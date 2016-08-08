@@ -16,7 +16,9 @@ o
 Participants typically form groups of about 2-4 individuals, take out their laptops, and dive into problems. 
 
 **Program**
+
 1)	Zero Day – happy hours starting 6PM on the 27th 
+
 2)	First Day - 28th 
 a.	9am – doors open and registration
 b.	10am – general instructions and Q&A
@@ -39,8 +41,7 @@ Hackathons have gotten a bad rap because of some that have an unhealthy, competi
 •	Welcoming to anyone with any skill sets (not just coders).
 •	Providing an opportunity for participants to learn something new.
 •	Providing space and time for participants to make headway on problems that are in focus.
-However, this is a hackathon and not a “powerpointathon”. You have to actually build something, but it does not have to be product quality because real life problems are hard! Think of the hackathon as a pit-stop on a long journey to solve problems or as a training session to prepare participants for solving problems. But use this 24-hour time period and create something from scratch.
-Since nobody is going to solve a problem in 24 hours, therefore it is not necessary to put unrealistic (and unhealthy) pressure on participants. 
+However, this is a hackathon and not a “powerpointathon”. You have to actually build something, but it does not have to be product quality because real life problems are hard! Think of the hackathon as a pit-stop on a long journey to solve problems or as a training session to prepare participants for solving problems. But use this 24-hour time period and create something from scratch. Since nobody is going to solve a problem in 24 hours, therefore it is not necessary to put unrealistic (and unhealthy) pressure on participants. 
 
 **Welcoming anyone with any skill sets**
 Non-tech people may get the feeling that they don’t belong because they don’t have skills, aren’t smart enough, etc. Hackathon Organizers will be available to help anyone realize they have something to contribute.
