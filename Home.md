@@ -17,9 +17,9 @@ Participants typically form groups of about 2-4 individuals, take out their lapt
 
 **Program**
 
-1)	Zero Day – happy hours starting 6PM on the 27th 
+1)	Zero Day (Sep 30th) – happy hours starting 6PM on the 27th 
 
-2)	First Day - 28th 
+2)	First Day - Oct 1st 
 a.	9am – doors open and registration
 b.	10am – general instructions and Q&A
 c.	10:30am – breakout sessions for special and optional topics workshops
@@ -28,7 +28,7 @@ e.	01:00pm – lunch
 f.	08:00pm – dinner
 g.	11:59pm – midnight pizza and beer
 
-3)	Second Day - 29th 
+3)	Second Day - Oct 2nd 
 a.	7:00am – breakfast
 b.	10:00am – hacking concludes
 c.	11:00am – hacks have to be submitted along with business model canvas and standard 5-page PPP
@@ -66,9 +66,10 @@ At the end of the event, a Demo Event (pitching and selection process) gives eac
 The judges will evaluate projects based on the following criteria:
 •	Creativity, 20%
 •	Feasibility, 20% 
-•	Scalability, 20%
+•	Scalability, 10%
 •	User experience, 20%
 •	Originality, 20%
+•	Completeness, 10%
 The panel of judges will include tech experts, subject matter experts, and sponsor reps (especially if supporting incubator as well)
 
 All codes need to be submitted (see requirements) at the end of the hackathon or by 10AM on September 29th. Functional website setup during the hack is considered to be a code. Before the demo event judges may inspect/evaluate the code. 
@@ -99,7 +100,7 @@ There will be a short training workshop at the start of the hackathon to give ev
 **Venue & Date**
 
 **Basic requirements**
-The venue to host this event will be The RocketLounge (1422 Hendry Street, 3rd Floor, Ft Myers, FL 33901) and the date will September 28th 10AM through September 29th 10AM. 
+The venue to host this event will be The RocketLounge (1422 Hendry Street, 3rd Floor, Ft Myers, FL 33901) and the date will October 1st 10AM through October 2nd 11AM. 
 Participants can use:
 •	Seating at flex and fix spaces and if necessary in offices
 •	Power outlet per table will be provided
@@ -142,7 +143,7 @@ Therefore, Be kind to others. Do not insult or put down other attendees. Behave 
 TRL wants this hackathon to be a safe place to create, learn, and build up a supportive community. Thank you for being a part of it! 
 
 **Happy hours**
-TRL will organize a pre-event happy hour the night before (together with the Monthly TRL FanClub and Networking Event) so that all participants get the chance to know each other in a relaxing setting. A post-event happy hour and demo event, the evening after the hackathon wraps up gives participants a chance to show off their project and to network with each other.
+TRL will organize a pre-event happy hour the night before (Sep 30th) so that all participants get the chance to know each other in a relaxing setting. A post-event happy hour and demo event, the evening after the hackathon wraps up gives participants a chance to show off their project and to network with each other.
 
 **Registration**
 Participants can RSVP for the event on the TRL Meetup site but still need to sign up through the hackathon website (www.trl-hackathon.com) as well as devpost site (trl-fall-hackathon-2016.devpost.com) established for uploading code.
